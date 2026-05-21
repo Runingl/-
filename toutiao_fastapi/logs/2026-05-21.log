@@ -1,0 +1,69 @@
+2026-05-21 10:08:55,242 - news_app - INFO - main.py:14 - Starting News App API
+2026-05-21 10:08:55,528 - news_app - INFO - main.py:14 - Starting News App API
+2026-05-21 10:09:23,971 - news_app - DEBUG - news.py:21 - Getting categories: skip=0, limit=100
+2026-05-21 10:10:11,293 - news_app - INFO - news.py:23 - Retrieved 8 categories
+2026-05-21 10:10:21,432 - news_app - DEBUG - news.py:21 - Getting categories: skip=0, limit=100
+2026-05-21 10:11:03,699 - news_app - INFO - news.py:23 - Retrieved 8 categories
+2026-05-21 10:11:15,405 - news_app - DEBUG - users.py:45 - User login attempt: username=testuser
+2026-05-21 10:11:15,429 - news_app - WARNING - users.py:48 - Login failed: username=testuser
+2026-05-21 10:11:15,430 - news_app - WARNING - exception.py:21 - HTTP Exception: 用户名或密码错误 - Path: http://localhost:8000/api/user/login
+2026-05-21 10:11:28,063 - news_app - DEBUG - users.py:28 - Registering user: username=testuser
+2026-05-21 10:11:28,373 - news_app - INFO - users.py:35 - User registered successfully: username=testuser, user_id=3
+2026-05-21 10:11:46,644 - news_app - DEBUG - users.py:45 - User login attempt: username=testuser
+2026-05-21 10:11:46,848 - news_app - INFO - users.py:51 - User logged in successfully: username=testuser, user_id=3
+2026-05-21 10:12:45,578 - news_app - DEBUG - users.py:45 - User login attempt: username=testuser
+2026-05-21 10:12:45,781 - news_app - INFO - users.py:51 - User logged in successfully: username=testuser, user_id=3
+2026-05-21 10:12:56,840 - news_app - DEBUG - news.py:145 - Deleting news: news_id=1
+2026-05-21 10:12:56,856 - news_app - DEBUG - news.py:114 - Deleting news: news_id=1
+2026-05-21 10:12:56,900 - news_app - INFO - news.py:122 - Deleted news: news_id=1
+2026-05-21 10:12:56,901 - news_app - INFO - news.py:159 - Deleted news: news_id=1, title=国家主席发表2024年新年贺词
+2026-05-21 10:13:08,345 - news_app - DEBUG - news.py:180 - Updating news: news_id=2
+2026-05-21 10:13:08,351 - news_app - DEBUG - news.py:151 - Updating news: news_id=2, title=??????, content=??????..., category_id=1
+2026-05-21 10:13:08,358 - news_app - INFO - news.py:189 - Updated news: news_id=2, title=??????
+2026-05-21 10:13:08,358 - news_app - INFO - news.py:212 - Updated news: news_id=2, title=??????
+2026-05-21 10:15:28,197 - news_app - DEBUG - news.py:21 - Getting categories: skip=0, limit=100
+2026-05-21 10:16:06,749 - news_app - DEBUG - news.py:21 - Getting categories: skip=0, limit=100
+2026-05-21 10:16:17,470 - news_app - INFO - news.py:23 - Retrieved 8 categories
+2026-05-21 10:16:37,025 - news_app - DEBUG - news.py:34 - Getting news list: category_id=2, page=1, page_size=10
+2026-05-21 10:16:37,905 - news_app - DEBUG - news.py:34 - Getting news list: category_id=3, page=1, page_size=10
+2026-05-21 10:16:38,397 - news_app - DEBUG - news.py:34 - Getting news list: category_id=4, page=1, page_size=10
+2026-05-21 10:16:38,829 - news_app - DEBUG - news.py:34 - Getting news list: category_id=5, page=1, page_size=10
+2026-05-21 10:16:57,041 - news_app - INFO - news.py:23 - Retrieved 8 categories
+2026-05-21 10:17:01,025 - news_app - DEBUG - news.py:58 - Getting news detail: news_id=2
+2026-05-21 10:17:01,055 - news_app - INFO - news.py:74 - Retrieved news detail: news_id=2, title=??????
+2026-05-21 10:17:23,010 - news_app - INFO - news.py:39 - Retrieved 10 news items for category 3, total: 51
+2026-05-21 10:17:25,756 - news_app - INFO - news.py:39 - Retrieved 10 news items for category 4, total: 57
+2026-05-21 10:17:26,991 - news_app - INFO - news.py:39 - Retrieved 10 news items for category 2, total: 51
+2026-05-21 10:17:28,815 - news_app - INFO - news.py:39 - Retrieved 10 news items for category 5, total: 46
+2026-05-21 10:19:54,652 - news_app - DEBUG - news.py:58 - Getting news detail: news_id=4
+2026-05-21 10:19:54,667 - news_app - INFO - news.py:74 - Retrieved news detail: news_id=4, title=2023年我国GDP同比增长5.2%
+2026-05-21 10:19:59,554 - news_app - DEBUG - news.py:21 - Getting categories: skip=0, limit=100
+2026-05-21 10:20:13,006 - news_app - DEBUG - news.py:34 - Getting news list: category_id=5, page=1, page_size=10
+2026-05-21 10:20:13,591 - news_app - DEBUG - news.py:34 - Getting news list: category_id=4, page=1, page_size=10
+2026-05-21 10:20:14,597 - news_app - DEBUG - news.py:34 - Getting news list: category_id=1, page=1, page_size=10
+2026-05-21 10:20:48,646 - news_app - INFO - news.py:23 - Retrieved 8 categories
+2026-05-21 10:20:56,107 - news_app - INFO - news.py:39 - Retrieved 10 news items for category 5, total: 46
+2026-05-21 10:20:58,751 - news_app - INFO - news.py:39 - Retrieved 10 news items for category 4, total: 57
+2026-05-21 10:21:03,912 - news_app - INFO - news.py:39 - Retrieved 10 news items for category 1, total: 50
+2026-05-21 10:23:15,495 - news_app - DEBUG - users.py:28 - Registering user: username=newuser
+2026-05-21 10:23:15,718 - news_app - INFO - users.py:35 - User registered successfully: username=newuser, user_id=4
+2026-05-21 10:23:43,435 - news_app - DEBUG - news.py:34 - Getting news list: category_id=1, page=1, page_size=10
+2026-05-21 10:24:30,092 - news_app - INFO - news.py:39 - Retrieved 10 news items for category 1, total: 50
+2026-05-21 10:24:42,806 - news_app - DEBUG - news.py:34 - Getting news list: category_id=1, page=1, page_size=10
+2026-05-21 10:25:35,414 - news_app - INFO - news.py:39 - Retrieved 10 news items for category 1, total: 50
+2026-05-21 10:26:28,590 - news_app - DEBUG - news.py:34 - Getting news list: category_id=1, page=1, page_size=10
+2026-05-21 10:27:10,706 - news_app - INFO - news.py:39 - Retrieved 10 news items for category 1, total: 50
+2026-05-21 10:28:24,913 - news_app - DEBUG - news.py:21 - Getting categories: skip=0, limit=100
+2026-05-21 10:28:24,937 - news_app - INFO - news.py:23 - Retrieved 8 categories
+2026-05-21 10:28:24,948 - news_app - DEBUG - news.py:34 - Getting news list: category_id=1, page=1, page_size=10
+2026-05-21 10:28:24,953 - news_app - INFO - news.py:39 - Retrieved 10 news items for category 1, total: 50
+2026-05-21 10:28:29,354 - news_app - DEBUG - news.py:58 - Getting news detail: news_id=2
+2026-05-21 10:28:29,366 - news_app - INFO - news.py:74 - Retrieved news detail: news_id=2, title=??????
+2026-05-21 10:28:35,928 - news_app - DEBUG - news.py:21 - Getting categories: skip=0, limit=100
+2026-05-21 10:28:35,930 - news_app - INFO - news.py:23 - Retrieved 8 categories
+2026-05-21 10:28:35,939 - news_app - DEBUG - news.py:34 - Getting news list: category_id=1, page=1, page_size=10
+2026-05-21 10:28:35,947 - news_app - INFO - news.py:39 - Retrieved 10 news items for category 1, total: 50
+2026-05-21 10:30:20,558 - news_app - DEBUG - news.py:21 - Getting categories: skip=0, limit=100
+2026-05-21 10:30:20,559 - news_app - INFO - news.py:23 - Retrieved 8 categories
+2026-05-21 10:30:20,573 - news_app - DEBUG - news.py:34 - Getting news list: category_id=1, page=1, page_size=10
+2026-05-21 10:30:20,577 - news_app - INFO - news.py:39 - Retrieved 10 news items for category 1, total: 50

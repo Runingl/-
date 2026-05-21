@@ -1,0 +1,60 @@
+2026-04-15 08:45:39,435 - news_app - INFO - main.py:14 - Starting News App API
+2026-04-15 08:45:39,845 - news_app - INFO - main.py:14 - Starting News App API
+2026-04-15 08:46:14,174 - news_app - INFO - main.py:14 - Starting News App API
+2026-04-15 08:46:14,285 - news_app - INFO - main.py:14 - Starting News App API
+2026-04-15 08:47:14,288 - news_app - INFO - main.py:14 - Starting News App API
+2026-04-15 08:47:14,431 - news_app - INFO - main.py:14 - Starting News App API
+2026-04-15 08:49:20,444 - news_app - DEBUG - users.py:70 - Getting current user info: not logged in or token expired
+2026-04-15 08:49:20,452 - news_app - DEBUG - users.py:70 - Getting current user info: not logged in or token expired
+2026-04-15 08:49:20,476 - news_app - DEBUG - news.py:21 - Getting categories: skip=0, limit=100
+2026-04-15 08:49:22,945 - news_app - DEBUG - users.py:70 - Getting current user info: not logged in or token expired
+2026-04-15 08:49:22,958 - news_app - DEBUG - users.py:70 - Getting current user info: not logged in or token expired
+2026-04-15 08:49:23,822 - news_app - DEBUG - users.py:70 - Getting current user info: not logged in or token expired
+2026-04-15 08:49:23,832 - news_app - DEBUG - users.py:70 - Getting current user info: not logged in or token expired
+2026-04-15 08:49:25,016 - news_app - DEBUG - users.py:70 - Getting current user info: not logged in or token expired
+2026-04-15 08:49:25,028 - news_app - DEBUG - users.py:70 - Getting current user info: not logged in or token expired
+2026-04-15 08:49:26,257 - news_app - DEBUG - users.py:70 - Getting current user info: not logged in or token expired
+2026-04-15 08:49:26,270 - news_app - DEBUG - users.py:70 - Getting current user info: not logged in or token expired
+2026-04-15 08:49:30,478 - news_app - DEBUG - news.py:21 - Getting categories: skip=0, limit=100
+2026-04-15 08:49:32,977 - news_app - DEBUG - news.py:21 - Getting categories: skip=0, limit=100
+2026-04-15 08:49:33,854 - news_app - DEBUG - news.py:21 - Getting categories: skip=0, limit=100
+2026-04-15 08:49:35,049 - news_app - DEBUG - news.py:21 - Getting categories: skip=0, limit=100
+2026-04-15 08:50:06,667 - news_app - DEBUG - news.py:21 - Getting categories: skip=0, limit=100
+2026-04-15 08:50:09,756 - news_app - INFO - news.py:23 - Retrieved 8 categories
+2026-04-15 08:50:14,912 - news_app - INFO - news.py:23 - Retrieved 8 categories
+2026-04-15 08:50:15,850 - news_app - INFO - news.py:23 - Retrieved 8 categories
+2026-04-15 08:50:19,552 - news_app - INFO - news.py:23 - Retrieved 8 categories
+2026-04-15 08:50:22,420 - news_app - INFO - news.py:23 - Retrieved 8 categories
+2026-04-15 08:50:51,833 - news_app - INFO - news.py:23 - Retrieved 8 categories
+2026-04-15 08:51:08,205 - news_app - DEBUG - news.py:21 - Getting categories: skip=0, limit=100
+2026-04-15 08:51:55,640 - news_app - INFO - news.py:23 - Retrieved 8 categories
+2026-04-15 08:52:17,125 - news_app - DEBUG - news.py:21 - Getting categories: skip=0, limit=100
+2026-04-15 08:52:27,431 - news_app - DEBUG - news.py:21 - Getting categories: skip=0, limit=100
+2026-04-15 08:53:06,683 - news_app - INFO - news.py:23 - Retrieved 8 categories
+2026-04-15 08:53:11,870 - news_app - INFO - news.py:23 - Retrieved 8 categories
+2026-04-15 08:58:38,179 - news_app - DEBUG - news.py:21 - Getting categories: skip=0, limit=100
+2026-04-15 08:59:20,969 - news_app - INFO - news.py:23 - Retrieved 8 categories
+2026-04-15 09:04:39,421 - news_app - INFO - main.py:14 - Starting News App API
+2026-04-15 09:04:39,617 - news_app - INFO - main.py:14 - Starting News App API
+2026-04-15 09:04:54,358 - news_app - DEBUG - news.py:21 - Getting categories: skip=0, limit=100
+2026-04-15 09:05:16,203 - news_app - DEBUG - news.py:21 - Getting categories: skip=0, limit=100
+2026-04-15 09:05:34,599 - news_app - INFO - news.py:23 - Retrieved 8 categories
+2026-04-15 09:06:04,822 - news_app - INFO - news.py:23 - Retrieved 8 categories
+2026-04-15 09:08:36,229 - news_app - DEBUG - news.py:21 - Getting categories: skip=0, limit=100
+2026-04-15 09:08:50,575 - news_app - DEBUG - news.py:21 - Getting categories: skip=0, limit=100
+2026-04-15 09:09:20,849 - news_app - DEBUG - news.py:21 - Getting categories: skip=0, limit=100
+2026-04-15 09:09:21,844 - news_app - INFO - news.py:23 - Retrieved 8 categories
+2026-04-15 09:09:36,613 - news_app - INFO - news.py:23 - Retrieved 8 categories
+2026-04-15 09:10:03,747 - news_app - INFO - news.py:23 - Retrieved 8 categories
+2026-04-15 09:10:27,204 - news_app - DEBUG - news.py:21 - Getting categories: skip=0, limit=100
+2026-04-15 09:11:15,439 - news_app - INFO - news.py:23 - Retrieved 8 categories
+2026-04-15 09:11:44,523 - news_app - DEBUG - news.py:21 - Getting categories: skip=0, limit=100
+2026-04-15 09:12:33,699 - news_app - INFO - news.py:23 - Retrieved 8 categories
+2026-04-15 09:14:17,309 - news_app - DEBUG - news.py:21 - Getting categories: skip=0, limit=100
+2026-04-15 09:15:02,414 - news_app - DEBUG - news.py:21 - Getting categories: skip=0, limit=100
+2026-04-15 09:15:05,899 - news_app - INFO - news.py:23 - Retrieved 8 categories
+2026-04-15 09:15:23,830 - news_app - DEBUG - news.py:21 - Getting categories: skip=0, limit=100
+2026-04-15 09:15:49,453 - news_app - INFO - news.py:23 - Retrieved 8 categories
+2026-04-15 09:16:07,250 - news_app - INFO - news.py:23 - Retrieved 8 categories
+2026-04-15 09:18:49,703 - news_app - DEBUG - news.py:21 - Getting categories: skip=0, limit=100
+2026-04-15 09:19:35,928 - news_app - INFO - news.py:23 - Retrieved 8 categories

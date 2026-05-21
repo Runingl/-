@@ -1,0 +1,555 @@
+2026-04-07 00:00:08,728 - news_app - INFO - main.py:14 - Starting News App API
+2026-04-07 00:00:48,351 - news_app - INFO - main.py:14 - Starting News App API
+2026-04-07 00:00:48,422 - news_app - INFO - main.py:14 - Starting News App API
+2026-04-07 00:01:01,080 - news_app - DEBUG - favorite.py:79 - Getting favorite list: user_id=2, page=1, page_size=10
+2026-04-07 00:01:01,099 - news_app - ERROR - exception.py:74 - SQLAlchemy Error: OperationalError - Path: http://localhost:8000/api/favorite/list?page=1&pageSize=10 - Error: (pymysql.err.OperationalError) (1054, "Unknown column 'news.author_id' in 'field list'")
+[SQL: SELECT news.id, news.title, news.description, news.content, news.image, news.author, news.author_id, news.category_id, news.views, news.publish_time, favorite.created_at AS favorite_time, favorite.id AS favorite_id 
+FROM news INNER JOIN favorite ON favorite.news_id = news.id 
+WHERE favorite.user_id = %s ORDER BY favorite.created_at DESC 
+ LIMIT %s, %s]
+[parameters: (2, 0, 10)]
+(Background on this error at: https://sqlalche.me/e/20/e3q8)
+2026-04-07 00:04:59,121 - news_app - INFO - main.py:14 - Starting News App API
+2026-04-07 00:05:20,355 - news_app - DEBUG - users.py:70 - Getting current user info: not logged in or token expired
+2026-04-07 00:05:20,365 - news_app - DEBUG - users.py:70 - Getting current user info: not logged in or token expired
+2026-04-07 00:05:20,380 - news_app - DEBUG - news.py:60 - Getting news detail: news_id=404
+2026-04-07 00:05:20,385 - news_app - ERROR - exception.py:74 - SQLAlchemy Error: OperationalError - Path: http://localhost:8000/api/news/detail?id=404 - Error: (pymysql.err.OperationalError) (1054, "Unknown column 'news.author_id' in 'field list'")
+[SQL: SELECT news.id, news.title, news.description, news.content, news.image, news.author, news.author_id, news.category_id, news.views, news.publish_time 
+FROM news 
+WHERE news.id = %s]
+[parameters: (404,)]
+(Background on this error at: https://sqlalche.me/e/20/e3q8)
+2026-04-07 00:05:20,405 - news_app - WARNING - exception.py:21 - HTTP Exception: 无效的令牌或已经过期 - Path: http://localhost:8000/api/favorite/check?newsId=404
+2026-04-07 00:05:20,422 - news_app - DEBUG - history.py:28 - Skipping history: user not logged in or token expired, news_id=404
+2026-04-07 00:05:24,551 - news_app - DEBUG - news.py:23 - Getting categories: skip=0, limit=100
+2026-04-07 00:05:24,573 - news_app - INFO - news.py:25 - Retrieved 8 categories
+2026-04-07 00:05:24,588 - news_app - DEBUG - news.py:36 - Getting news list: category_id=1, page=1, page_size=10
+2026-04-07 00:05:24,596 - news_app - INFO - news.py:41 - Retrieved 10 news items for category 1, total: 51
+2026-04-07 00:05:25,991 - news_app - DEBUG - news.py:23 - Getting categories: skip=0, limit=100
+2026-04-07 00:05:25,993 - news_app - INFO - news.py:25 - Retrieved 8 categories
+2026-04-07 00:05:27,284 - news_app - DEBUG - favorite.py:79 - Getting favorite list: user_id=2, page=1, page_size=10
+2026-04-07 00:05:27,290 - news_app - ERROR - exception.py:74 - SQLAlchemy Error: OperationalError - Path: http://localhost:8000/api/favorite/list?page=1&pageSize=10 - Error: (pymysql.err.OperationalError) (1054, "Unknown column 'news.author_id' in 'field list'")
+[SQL: SELECT news.id, news.title, news.description, news.content, news.image, news.author, news.author_id, news.category_id, news.views, news.publish_time, favorite.created_at AS favorite_time, favorite.id AS favorite_id 
+FROM news INNER JOIN favorite ON favorite.news_id = news.id 
+WHERE favorite.user_id = %s ORDER BY favorite.created_at DESC 
+ LIMIT %s, %s]
+[parameters: (2, 0, 10)]
+(Background on this error at: https://sqlalche.me/e/20/e3q8)
+2026-04-07 00:05:28,815 - news_app - DEBUG - history.py:45 - Getting history list: user_id=2, page=1, page_size=10
+2026-04-07 00:05:28,827 - news_app - ERROR - exception.py:74 - SQLAlchemy Error: OperationalError - Path: http://localhost:8000/api/history/list?page=1&pageSize=10 - Error: (pymysql.err.OperationalError) (1054, "Unknown column 'news.author_id' in 'field list'")
+[SQL: SELECT news.id, news.title, news.description, news.content, news.image, news.author, news.author_id, news.category_id, news.views, news.publish_time, history.view_time AS view_time, history.id AS history_id 
+FROM news INNER JOIN history ON history.news_id = news.id 
+WHERE history.user_id = %s ORDER BY history.view_time DESC 
+ LIMIT %s, %s]
+[parameters: (2, 0, 10)]
+(Background on this error at: https://sqlalche.me/e/20/e3q8)
+2026-04-07 00:05:30,141 - news_app - DEBUG - ai.py:55 - Get chat history for user: 2
+2026-04-07 00:05:30,142 - news_app - DEBUG - ai_service.py:90 - Get chat history: user_id=2
+2026-04-07 00:05:30,143 - news_app - INFO - ai.py:60 - Retrieved chat history for user: 2
+2026-04-07 00:05:31,613 - news_app - DEBUG - users.py:77 - Getting current user info: user_id=2, username=dk
+2026-04-07 00:05:31,614 - news_app - INFO - users.py:78 - Retrieved current user info: user_id=2, username=dk
+2026-04-07 00:05:46,572 - news_app - DEBUG - users.py:45 - User login attempt: username=dk
+2026-04-07 00:05:47,185 - news_app - INFO - users.py:51 - User logged in successfully: username=dk, user_id=2
+2026-04-07 00:05:47,482 - news_app - DEBUG - users.py:70 - Getting current user info: not logged in or token expired
+2026-04-07 00:05:47,504 - news_app - DEBUG - users.py:70 - Getting current user info: not logged in or token expired
+2026-04-07 00:05:47,536 - news_app - DEBUG - news.py:60 - Getting news detail: news_id=404
+2026-04-07 00:05:47,581 - news_app - ERROR - exception.py:74 - SQLAlchemy Error: OperationalError - Path: http://localhost:8000/api/news/detail?id=404 - Error: (pymysql.err.OperationalError) (1054, "Unknown column 'news.author_id' in 'field list'")
+[SQL: SELECT news.id, news.title, news.description, news.content, news.image, news.author, news.author_id, news.category_id, news.views, news.publish_time 
+FROM news 
+WHERE news.id = %s]
+[parameters: (404,)]
+(Background on this error at: https://sqlalche.me/e/20/e3q8)
+2026-04-07 00:05:47,631 - news_app - WARNING - exception.py:21 - HTTP Exception: 无效的令牌或已经过期 - Path: http://localhost:8000/api/favorite/check?newsId=404
+2026-04-07 00:05:47,658 - news_app - DEBUG - history.py:28 - Skipping history: user not logged in or token expired, news_id=404
+2026-04-07 00:05:47,852 - news_app - DEBUG - users.py:70 - Getting current user info: not logged in or token expired
+2026-04-07 00:05:47,865 - news_app - DEBUG - users.py:70 - Getting current user info: not logged in or token expired
+2026-04-07 00:05:47,876 - news_app - DEBUG - users.py:70 - Getting current user info: not logged in or token expired
+2026-04-07 00:05:47,887 - news_app - DEBUG - users.py:70 - Getting current user info: not logged in or token expired
+2026-04-07 00:05:47,901 - news_app - DEBUG - news.py:60 - Getting news detail: news_id=1
+2026-04-07 00:05:47,909 - news_app - ERROR - exception.py:74 - SQLAlchemy Error: OperationalError - Path: http://localhost:8000/api/news/detail?id=1 - Error: (pymysql.err.OperationalError) (1054, "Unknown column 'news.author_id' in 'field list'")
+[SQL: SELECT news.id, news.title, news.description, news.content, news.image, news.author, news.author_id, news.category_id, news.views, news.publish_time 
+FROM news 
+WHERE news.id = %s]
+[parameters: (1,)]
+(Background on this error at: https://sqlalche.me/e/20/e3q8)
+2026-04-07 00:05:47,942 - news_app - DEBUG - news.py:60 - Getting news detail: news_id=1
+2026-04-07 00:05:47,946 - news_app - DEBUG - users.py:70 - Getting current user info: not logged in or token expired
+2026-04-07 00:05:47,950 - news_app - ERROR - exception.py:74 - SQLAlchemy Error: OperationalError - Path: http://localhost:8000/api/news/detail?id=1 - Error: (pymysql.err.OperationalError) (1054, "Unknown column 'news.author_id' in 'field list'")
+[SQL: SELECT news.id, news.title, news.description, news.content, news.image, news.author, news.author_id, news.category_id, news.views, news.publish_time 
+FROM news 
+WHERE news.id = %s]
+[parameters: (1,)]
+(Background on this error at: https://sqlalche.me/e/20/e3q8)
+2026-04-07 00:05:47,999 - news_app - DEBUG - users.py:70 - Getting current user info: not logged in or token expired
+2026-04-07 00:05:48,001 - news_app - WARNING - exception.py:21 - HTTP Exception: 无效的令牌或已经过期 - Path: http://localhost:8000/api/favorite/check?newsId=1
+2026-04-07 00:05:48,012 - news_app - DEBUG - users.py:70 - Getting current user info: not logged in or token expired
+2026-04-07 00:05:48,020 - news_app - DEBUG - news.py:23 - Getting categories: skip=0, limit=100
+2026-04-07 00:05:48,023 - news_app - INFO - news.py:25 - Retrieved 8 categories
+2026-04-07 00:05:48,026 - news_app - WARNING - exception.py:21 - HTTP Exception: 无效的令牌或已经过期 - Path: http://localhost:8000/api/favorite/check?newsId=1
+2026-04-07 00:05:48,032 - news_app - DEBUG - history.py:28 - Skipping history: user not logged in or token expired, news_id=1
+2026-04-07 00:05:48,034 - news_app - DEBUG - users.py:70 - Getting current user info: not logged in or token expired
+2026-04-07 00:05:48,050 - news_app - DEBUG - history.py:28 - Skipping history: user not logged in or token expired, news_id=1
+2026-04-07 00:05:48,053 - news_app - DEBUG - news.py:23 - Getting categories: skip=0, limit=100
+2026-04-07 00:05:48,055 - news_app - INFO - news.py:25 - Retrieved 8 categories
+2026-04-07 00:05:48,058 - news_app - DEBUG - news.py:36 - Getting news list: category_id=1, page=1, page_size=10
+2026-04-07 00:05:48,064 - news_app - INFO - news.py:41 - Retrieved 10 news items for category 1, total: 51
+2026-04-07 00:05:48,073 - news_app - DEBUG - news.py:36 - Getting news list: category_id=1, page=1, page_size=10
+2026-04-07 00:05:48,076 - news_app - INFO - news.py:41 - Retrieved 10 news items for category 1, total: 51
+2026-04-07 00:05:57,987 - news_app - DEBUG - users.py:70 - Getting current user info: not logged in or token expired
+2026-04-07 00:05:58,007 - news_app - DEBUG - users.py:70 - Getting current user info: not logged in or token expired
+2026-04-07 00:05:58,025 - news_app - DEBUG - news.py:60 - Getting news detail: news_id=404
+2026-04-07 00:05:58,030 - news_app - ERROR - exception.py:74 - SQLAlchemy Error: OperationalError - Path: http://localhost:8000/api/news/detail?id=404 - Error: (pymysql.err.OperationalError) (1054, "Unknown column 'news.author_id' in 'field list'")
+[SQL: SELECT news.id, news.title, news.description, news.content, news.image, news.author, news.author_id, news.category_id, news.views, news.publish_time 
+FROM news 
+WHERE news.id = %s]
+[parameters: (404,)]
+(Background on this error at: https://sqlalche.me/e/20/e3q8)
+2026-04-07 00:05:58,063 - news_app - WARNING - exception.py:21 - HTTP Exception: 无效的令牌或已经过期 - Path: http://localhost:8000/api/favorite/check?newsId=404
+2026-04-07 00:05:58,086 - news_app - DEBUG - history.py:28 - Skipping history: user not logged in or token expired, news_id=404
+2026-04-07 00:05:58,175 - news_app - DEBUG - users.py:70 - Getting current user info: not logged in or token expired
+2026-04-07 00:05:58,190 - news_app - DEBUG - users.py:70 - Getting current user info: not logged in or token expired
+2026-04-07 00:05:58,199 - news_app - DEBUG - users.py:70 - Getting current user info: not logged in or token expired
+2026-04-07 00:05:58,213 - news_app - DEBUG - users.py:70 - Getting current user info: not logged in or token expired
+2026-04-07 00:05:58,215 - news_app - DEBUG - news.py:23 - Getting categories: skip=0, limit=100
+2026-04-07 00:05:58,217 - news_app - INFO - news.py:25 - Retrieved 8 categories
+2026-04-07 00:05:58,230 - news_app - DEBUG - users.py:70 - Getting current user info: not logged in or token expired
+2026-04-07 00:05:58,242 - news_app - DEBUG - users.py:70 - Getting current user info: not logged in or token expired
+2026-04-07 00:05:58,248 - news_app - DEBUG - news.py:36 - Getting news list: category_id=1, page=1, page_size=10
+2026-04-07 00:05:58,256 - news_app - DEBUG - news.py:23 - Getting categories: skip=0, limit=100
+2026-04-07 00:05:58,258 - news_app - INFO - news.py:41 - Retrieved 10 news items for category 1, total: 51
+2026-04-07 00:05:58,259 - news_app - INFO - news.py:25 - Retrieved 8 categories
+2026-04-07 00:05:58,265 - news_app - DEBUG - users.py:70 - Getting current user info: not logged in or token expired
+2026-04-07 00:05:58,271 - news_app - DEBUG - news.py:60 - Getting news detail: news_id=1
+2026-04-07 00:05:58,280 - news_app - DEBUG - users.py:70 - Getting current user info: not logged in or token expired
+2026-04-07 00:05:58,282 - news_app - ERROR - exception.py:74 - SQLAlchemy Error: OperationalError - Path: http://localhost:8000/api/news/detail?id=1 - Error: (pymysql.err.OperationalError) (1054, "Unknown column 'news.author_id' in 'field list'")
+[SQL: SELECT news.id, news.title, news.description, news.content, news.image, news.author, news.author_id, news.category_id, news.views, news.publish_time 
+FROM news 
+WHERE news.id = %s]
+[parameters: (1,)]
+(Background on this error at: https://sqlalche.me/e/20/e3q8)
+2026-04-07 00:05:58,295 - news_app - DEBUG - news.py:36 - Getting news list: category_id=1, page=1, page_size=10
+2026-04-07 00:05:58,300 - news_app - INFO - news.py:41 - Retrieved 10 news items for category 1, total: 51
+2026-04-07 00:05:58,302 - news_app - DEBUG - news.py:60 - Getting news detail: news_id=1
+2026-04-07 00:05:58,309 - news_app - ERROR - exception.py:74 - SQLAlchemy Error: OperationalError - Path: http://localhost:8000/api/news/detail?id=1 - Error: (pymysql.err.OperationalError) (1054, "Unknown column 'news.author_id' in 'field list'")
+[SQL: SELECT news.id, news.title, news.description, news.content, news.image, news.author, news.author_id, news.category_id, news.views, news.publish_time 
+FROM news 
+WHERE news.id = %s]
+[parameters: (1,)]
+(Background on this error at: https://sqlalche.me/e/20/e3q8)
+2026-04-07 00:05:58,326 - news_app - WARNING - exception.py:21 - HTTP Exception: 无效的令牌或已经过期 - Path: http://localhost:8000/api/favorite/check?newsId=1
+2026-04-07 00:05:58,348 - news_app - WARNING - exception.py:21 - HTTP Exception: 无效的令牌或已经过期 - Path: http://localhost:8000/api/favorite/check?newsId=1
+2026-04-07 00:05:58,354 - news_app - DEBUG - history.py:28 - Skipping history: user not logged in or token expired, news_id=1
+2026-04-07 00:05:58,364 - news_app - DEBUG - history.py:28 - Skipping history: user not logged in or token expired, news_id=1
+2026-04-07 00:06:07,976 - news_app - INFO - main.py:14 - Starting News App API
+2026-04-07 00:06:08,116 - news_app - INFO - main.py:14 - Starting News App API
+2026-04-07 00:06:25,234 - news_app - DEBUG - users.py:45 - User login attempt: username=dk
+2026-04-07 00:06:25,577 - news_app - INFO - users.py:51 - User logged in successfully: username=dk, user_id=2
+2026-04-07 00:06:25,640 - news_app - DEBUG - news.py:21 - Getting categories: skip=0, limit=100
+2026-04-07 00:06:25,643 - news_app - INFO - news.py:23 - Retrieved 8 categories
+2026-04-07 00:06:25,658 - news_app - DEBUG - news.py:34 - Getting news list: category_id=1, page=1, page_size=10
+2026-04-07 00:06:25,668 - news_app - INFO - news.py:39 - Retrieved 10 news items for category 1, total: 51
+2026-04-07 00:06:28,495 - news_app - DEBUG - favorite.py:79 - Getting favorite list: user_id=2, page=1, page_size=10
+2026-04-07 00:06:28,511 - news_app - INFO - favorite.py:100 - Retrieved 0 favorites for user 2, total: 0
+2026-04-07 00:06:31,023 - news_app - DEBUG - history.py:45 - Getting history list: user_id=2, page=1, page_size=10
+2026-04-07 00:06:31,036 - news_app - INFO - history.py:64 - Retrieved 2 history items for user 2, total: 2
+2026-04-07 00:06:35,507 - news_app - DEBUG - users.py:70 - Getting current user info: not logged in or token expired
+2026-04-07 00:06:35,589 - news_app - DEBUG - history.py:45 - Getting history list: user_id=2, page=1, page_size=10
+2026-04-07 00:06:35,606 - news_app - INFO - history.py:64 - Retrieved 2 history items for user 2, total: 2
+2026-04-07 00:06:35,625 - news_app - DEBUG - users.py:70 - Getting current user info: not logged in or token expired
+2026-04-07 00:06:35,655 - news_app - DEBUG - news.py:58 - Getting news detail: news_id=404
+2026-04-07 00:06:35,690 - news_app - DEBUG - users.py:70 - Getting current user info: not logged in or token expired
+2026-04-07 00:06:35,694 - news_app - INFO - news.py:74 - Retrieved news detail: news_id=404, title=测试
+2026-04-07 00:06:35,736 - news_app - DEBUG - users.py:70 - Getting current user info: not logged in or token expired
+2026-04-07 00:06:35,777 - news_app - DEBUG - users.py:70 - Getting current user info: not logged in or token expired
+2026-04-07 00:06:35,779 - news_app - WARNING - exception.py:21 - HTTP Exception: 无效的令牌或已经过期 - Path: http://localhost:8000/api/favorite/check?newsId=404
+2026-04-07 00:06:35,806 - news_app - DEBUG - users.py:70 - Getting current user info: not logged in or token expired
+2026-04-07 00:06:35,822 - news_app - DEBUG - history.py:28 - Skipping history: user not logged in or token expired, news_id=404
+2026-04-07 00:06:35,831 - news_app - DEBUG - users.py:70 - Getting current user info: not logged in or token expired
+2026-04-07 00:06:35,835 - news_app - DEBUG - news.py:58 - Getting news detail: news_id=1
+2026-04-07 00:06:35,840 - news_app - DEBUG - news.py:21 - Getting categories: skip=0, limit=100
+2026-04-07 00:06:35,842 - news_app - INFO - news.py:23 - Retrieved 8 categories
+2026-04-07 00:06:35,854 - news_app - DEBUG - users.py:70 - Getting current user info: not logged in or token expired
+2026-04-07 00:06:35,871 - news_app - DEBUG - users.py:70 - Getting current user info: not logged in or token expired
+2026-04-07 00:06:35,872 - news_app - DEBUG - news.py:34 - Getting news list: category_id=1, page=1, page_size=10
+2026-04-07 00:06:35,880 - news_app - INFO - news.py:39 - Retrieved 10 news items for category 1, total: 51
+2026-04-07 00:06:35,887 - news_app - INFO - news.py:74 - Retrieved news detail: news_id=1, title=国家主席发表2024年新年贺词
+2026-04-07 00:06:35,896 - news_app - DEBUG - users.py:70 - Getting current user info: not logged in or token expired
+2026-04-07 00:06:35,904 - news_app - DEBUG - news.py:58 - Getting news detail: news_id=1
+2026-04-07 00:06:35,922 - news_app - INFO - news.py:74 - Retrieved news detail: news_id=1, title=国家主席发表2024年新年贺词
+2026-04-07 00:06:35,926 - news_app - DEBUG - news.py:21 - Getting categories: skip=0, limit=100
+2026-04-07 00:06:35,928 - news_app - INFO - news.py:23 - Retrieved 8 categories
+2026-04-07 00:06:35,939 - news_app - WARNING - exception.py:21 - HTTP Exception: 无效的令牌或已经过期 - Path: http://localhost:8000/api/favorite/check?newsId=1
+2026-04-07 00:06:35,958 - news_app - DEBUG - news.py:34 - Getting news list: category_id=1, page=1, page_size=10
+2026-04-07 00:06:35,964 - news_app - INFO - news.py:39 - Retrieved 10 news items for category 1, total: 51
+2026-04-07 00:06:35,966 - news_app - WARNING - exception.py:21 - HTTP Exception: 无效的令牌或已经过期 - Path: http://localhost:8000/api/favorite/check?newsId=1
+2026-04-07 00:06:35,973 - news_app - DEBUG - history.py:28 - Skipping history: user not logged in or token expired, news_id=1
+2026-04-07 00:06:36,026 - news_app - DEBUG - history.py:28 - Skipping history: user not logged in or token expired, news_id=1
+2026-04-07 00:06:45,409 - news_app - DEBUG - users.py:70 - Getting current user info: not logged in or token expired
+2026-04-07 00:06:45,426 - news_app - DEBUG - users.py:70 - Getting current user info: not logged in or token expired
+2026-04-07 00:06:45,443 - news_app - DEBUG - news.py:58 - Getting news detail: news_id=404
+2026-04-07 00:06:45,462 - news_app - INFO - news.py:74 - Retrieved news detail: news_id=404, title=测试
+2026-04-07 00:06:45,495 - news_app - DEBUG - users.py:70 - Getting current user info: not logged in or token expired
+2026-04-07 00:06:45,533 - news_app - WARNING - exception.py:21 - HTTP Exception: 无效的令牌或已经过期 - Path: http://localhost:8000/api/favorite/check?newsId=404
+2026-04-07 00:06:45,534 - news_app - DEBUG - history.py:45 - Getting history list: user_id=2, page=1, page_size=10
+2026-04-07 00:06:45,542 - news_app - DEBUG - users.py:70 - Getting current user info: not logged in or token expired
+2026-04-07 00:06:45,553 - news_app - INFO - history.py:64 - Retrieved 2 history items for user 2, total: 2
+2026-04-07 00:06:45,569 - news_app - DEBUG - users.py:70 - Getting current user info: not logged in or token expired
+2026-04-07 00:06:45,573 - news_app - DEBUG - history.py:28 - Skipping history: user not logged in or token expired, news_id=404
+2026-04-07 00:06:45,580 - news_app - DEBUG - news.py:58 - Getting news detail: news_id=1
+2026-04-07 00:06:45,588 - news_app - DEBUG - users.py:70 - Getting current user info: not logged in or token expired
+2026-04-07 00:06:45,593 - news_app - INFO - news.py:74 - Retrieved news detail: news_id=1, title=国家主席发表2024年新年贺词
+2026-04-07 00:06:45,600 - news_app - DEBUG - users.py:70 - Getting current user info: not logged in or token expired
+2026-04-07 00:06:45,610 - news_app - DEBUG - users.py:70 - Getting current user info: not logged in or token expired
+2026-04-07 00:06:45,621 - news_app - DEBUG - news.py:21 - Getting categories: skip=0, limit=100
+2026-04-07 00:06:45,622 - news_app - INFO - news.py:23 - Retrieved 8 categories
+2026-04-07 00:06:45,626 - news_app - WARNING - exception.py:21 - HTTP Exception: 无效的令牌或已经过期 - Path: http://localhost:8000/api/favorite/check?newsId=1
+2026-04-07 00:06:45,628 - news_app - DEBUG - users.py:70 - Getting current user info: not logged in or token expired
+2026-04-07 00:06:45,634 - news_app - DEBUG - news.py:58 - Getting news detail: news_id=1
+2026-04-07 00:06:45,645 - news_app - DEBUG - users.py:70 - Getting current user info: not logged in or token expired
+2026-04-07 00:06:45,653 - news_app - DEBUG - news.py:34 - Getting news list: category_id=1, page=1, page_size=10
+2026-04-07 00:06:45,654 - news_app - INFO - news.py:74 - Retrieved news detail: news_id=1, title=国家主席发表2024年新年贺词
+2026-04-07 00:06:45,661 - news_app - INFO - news.py:39 - Retrieved 10 news items for category 1, total: 51
+2026-04-07 00:06:45,665 - news_app - DEBUG - history.py:28 - Skipping history: user not logged in or token expired, news_id=1
+2026-04-07 00:06:45,669 - news_app - DEBUG - news.py:21 - Getting categories: skip=0, limit=100
+2026-04-07 00:06:45,673 - news_app - INFO - news.py:23 - Retrieved 8 categories
+2026-04-07 00:06:45,686 - news_app - WARNING - exception.py:21 - HTTP Exception: 无效的令牌或已经过期 - Path: http://localhost:8000/api/favorite/check?newsId=1
+2026-04-07 00:06:45,693 - news_app - DEBUG - news.py:34 - Getting news list: category_id=1, page=1, page_size=10
+2026-04-07 00:06:45,699 - news_app - INFO - news.py:39 - Retrieved 10 news items for category 1, total: 51
+2026-04-07 00:06:45,705 - news_app - DEBUG - history.py:28 - Skipping history: user not logged in or token expired, news_id=1
+2026-04-07 00:06:49,976 - news_app - WARNING - exception.py:21 - HTTP Exception: 无效的令牌或已经过期 - Path: http://localhost:8000/api/favorite/list?page=1&pageSize=10
+2026-04-07 00:06:58,224 - news_app - WARNING - exception.py:21 - HTTP Exception: 无效的令牌或已经过期 - Path: http://localhost:8000/api/favorite/list?page=1&pageSize=10
+2026-04-07 00:06:58,322 - news_app - DEBUG - users.py:70 - Getting current user info: not logged in or token expired
+2026-04-07 00:06:58,340 - news_app - DEBUG - history.py:45 - Getting history list: user_id=2, page=1, page_size=10
+2026-04-07 00:06:58,345 - news_app - DEBUG - users.py:70 - Getting current user info: not logged in or token expired
+2026-04-07 00:06:58,354 - news_app - INFO - history.py:64 - Retrieved 2 history items for user 2, total: 2
+2026-04-07 00:06:58,370 - news_app - DEBUG - users.py:70 - Getting current user info: not logged in or token expired
+2026-04-07 00:06:58,383 - news_app - DEBUG - users.py:70 - Getting current user info: not logged in or token expired
+2026-04-07 00:06:58,401 - news_app - DEBUG - users.py:70 - Getting current user info: not logged in or token expired
+2026-04-07 00:06:58,419 - news_app - DEBUG - news.py:21 - Getting categories: skip=0, limit=100
+2026-04-07 00:06:58,421 - news_app - DEBUG - users.py:70 - Getting current user info: not logged in or token expired
+2026-04-07 00:06:58,422 - news_app - DEBUG - news.py:58 - Getting news detail: news_id=1
+2026-04-07 00:06:58,432 - news_app - INFO - news.py:23 - Retrieved 8 categories
+2026-04-07 00:06:58,452 - news_app - DEBUG - users.py:70 - Getting current user info: not logged in or token expired
+2026-04-07 00:06:58,465 - news_app - INFO - news.py:74 - Retrieved news detail: news_id=1, title=国家主席发表2024年新年贺词
+2026-04-07 00:06:58,476 - news_app - DEBUG - users.py:70 - Getting current user info: not logged in or token expired
+2026-04-07 00:06:58,483 - news_app - DEBUG - news.py:34 - Getting news list: category_id=1, page=1, page_size=10
+2026-04-07 00:06:58,490 - news_app - INFO - news.py:39 - Retrieved 10 news items for category 1, total: 51
+2026-04-07 00:06:58,506 - news_app - DEBUG - news.py:21 - Getting categories: skip=0, limit=100
+2026-04-07 00:06:58,508 - news_app - INFO - news.py:23 - Retrieved 8 categories
+2026-04-07 00:06:58,518 - news_app - DEBUG - news.py:58 - Getting news detail: news_id=1
+2026-04-07 00:06:58,524 - news_app - WARNING - exception.py:21 - HTTP Exception: 无效的令牌或已经过期 - Path: http://localhost:8000/api/favorite/check?newsId=1
+2026-04-07 00:06:58,533 - news_app - INFO - news.py:74 - Retrieved news detail: news_id=1, title=国家主席发表2024年新年贺词
+2026-04-07 00:06:58,540 - news_app - DEBUG - news.py:34 - Getting news list: category_id=1, page=1, page_size=10
+2026-04-07 00:06:58,547 - news_app - INFO - news.py:39 - Retrieved 10 news items for category 1, total: 51
+2026-04-07 00:06:58,557 - news_app - DEBUG - history.py:28 - Skipping history: user not logged in or token expired, news_id=1
+2026-04-07 00:06:58,585 - news_app - WARNING - exception.py:21 - HTTP Exception: 无效的令牌或已经过期 - Path: http://localhost:8000/api/favorite/check?newsId=1
+2026-04-07 00:06:58,606 - news_app - DEBUG - history.py:28 - Skipping history: user not logged in or token expired, news_id=1
+2026-04-07 00:07:30,535 - news_app - DEBUG - favorite.py:79 - Getting favorite list: user_id=2, page=1, page_size=10
+2026-04-07 00:07:30,540 - news_app - INFO - favorite.py:100 - Retrieved 0 favorites for user 2, total: 0
+2026-04-07 00:07:32,409 - news_app - DEBUG - history.py:45 - Getting history list: user_id=2, page=1, page_size=10
+2026-04-07 00:07:32,413 - news_app - INFO - history.py:64 - Retrieved 2 history items for user 2, total: 2
+2026-04-07 00:07:33,850 - news_app - DEBUG - ai.py:55 - Get chat history for user: 2
+2026-04-07 00:07:33,851 - news_app - DEBUG - ai_service.py:90 - Get chat history: user_id=2
+2026-04-07 00:07:33,851 - news_app - INFO - ai.py:60 - Retrieved chat history for user: 2
+2026-04-07 00:07:35,385 - news_app - DEBUG - news.py:21 - Getting categories: skip=0, limit=100
+2026-04-07 00:07:35,386 - news_app - INFO - news.py:23 - Retrieved 8 categories
+2026-04-07 00:07:36,585 - news_app - DEBUG - news.py:21 - Getting categories: skip=0, limit=100
+2026-04-07 00:07:36,586 - news_app - INFO - news.py:23 - Retrieved 8 categories
+2026-04-07 00:07:36,600 - news_app - DEBUG - news.py:34 - Getting news list: category_id=1, page=1, page_size=10
+2026-04-07 00:07:36,607 - news_app - INFO - news.py:39 - Retrieved 10 news items for category 1, total: 51
+2026-04-07 00:07:37,756 - news_app - DEBUG - news.py:21 - Getting categories: skip=0, limit=100
+2026-04-07 00:07:37,757 - news_app - INFO - news.py:23 - Retrieved 8 categories
+2026-04-07 00:07:38,619 - news_app - DEBUG - favorite.py:79 - Getting favorite list: user_id=2, page=1, page_size=10
+2026-04-07 00:07:38,626 - news_app - INFO - favorite.py:100 - Retrieved 0 favorites for user 2, total: 0
+2026-04-07 00:07:40,444 - news_app - DEBUG - history.py:45 - Getting history list: user_id=2, page=1, page_size=10
+2026-04-07 00:07:40,453 - news_app - INFO - history.py:64 - Retrieved 2 history items for user 2, total: 2
+2026-04-07 00:07:42,444 - news_app - DEBUG - ai.py:55 - Get chat history for user: 2
+2026-04-07 00:07:42,445 - news_app - DEBUG - ai_service.py:90 - Get chat history: user_id=2
+2026-04-07 00:07:42,445 - news_app - INFO - ai.py:60 - Retrieved chat history for user: 2
+2026-04-07 00:07:44,809 - news_app - DEBUG - users.py:77 - Getting current user info: user_id=2, username=dk
+2026-04-07 00:07:44,809 - news_app - INFO - users.py:78 - Retrieved current user info: user_id=2, username=dk
+2026-04-07 00:08:22,444 - news_app - INFO - main.py:14 - Starting News App API
+2026-04-07 00:09:54,149 - news_app - INFO - main.py:14 - Starting News App API
+2026-04-07 00:09:54,263 - news_app - INFO - main.py:14 - Starting News App API
+2026-04-07 00:11:49,090 - news_app - DEBUG - news.py:21 - Getting categories: skip=0, limit=100
+2026-04-07 00:11:49,104 - news_app - INFO - news.py:23 - Retrieved 8 categories
+2026-04-07 00:11:49,120 - news_app - DEBUG - news.py:34 - Getting news list: category_id=1, page=1, page_size=10
+2026-04-07 00:11:49,177 - news_app - INFO - news.py:39 - Retrieved 10 news items for category 1, total: 51
+2026-04-07 00:11:50,987 - news_app - DEBUG - news.py:21 - Getting categories: skip=0, limit=100
+2026-04-07 00:11:50,988 - news_app - INFO - news.py:23 - Retrieved 8 categories
+2026-04-07 00:11:52,130 - news_app - DEBUG - favorite.py:91 - Getting favorite list: user_id=2, page=1, page_size=10
+2026-04-07 00:11:52,144 - news_app - INFO - favorite.py:112 - Retrieved 0 favorites for user 2, total: 0
+2026-04-07 00:11:54,011 - news_app - DEBUG - history.py:50 - Getting history list: user_id=2, page=1, page_size=10
+2026-04-07 00:11:54,031 - news_app - INFO - history.py:69 - Retrieved 2 history items for user 2, total: 2
+2026-04-07 00:11:55,543 - news_app - DEBUG - ai.py:55 - Get chat history for user: 2
+2026-04-07 00:11:55,543 - news_app - DEBUG - ai_service.py:90 - Get chat history: user_id=2
+2026-04-07 00:11:55,544 - news_app - INFO - ai.py:60 - Retrieved chat history for user: 2
+2026-04-07 00:11:56,996 - news_app - DEBUG - favorite.py:91 - Getting favorite list: user_id=2, page=1, page_size=10
+2026-04-07 00:11:57,005 - news_app - INFO - favorite.py:112 - Retrieved 0 favorites for user 2, total: 0
+2026-04-07 00:16:27,533 - news_app - DEBUG - users.py:70 - Getting current user info: not logged in or token expired
+2026-04-07 00:16:27,543 - news_app - DEBUG - users.py:70 - Getting current user info: not logged in or token expired
+2026-04-07 00:16:27,561 - news_app - DEBUG - users.py:70 - Getting current user info: not logged in or token expired
+2026-04-07 00:16:27,577 - news_app - DEBUG - users.py:70 - Getting current user info: not logged in or token expired
+2026-04-07 00:16:27,591 - news_app - DEBUG - users.py:70 - Getting current user info: not logged in or token expired
+2026-04-07 00:16:27,602 - news_app - DEBUG - users.py:70 - Getting current user info: not logged in or token expired
+2026-04-07 00:16:27,608 - news_app - DEBUG - news.py:58 - Getting news detail: news_id=1
+2026-04-07 00:16:27,621 - news_app - DEBUG - news.py:21 - Getting categories: skip=0, limit=100
+2026-04-07 00:16:27,622 - news_app - INFO - news.py:23 - Retrieved 8 categories
+2026-04-07 00:16:27,635 - news_app - DEBUG - users.py:70 - Getting current user info: not logged in or token expired
+2026-04-07 00:16:27,638 - news_app - INFO - news.py:74 - Retrieved news detail: news_id=1, title=国家主席发表2024年新年贺词
+2026-04-07 00:16:27,650 - news_app - DEBUG - users.py:70 - Getting current user info: not logged in or token expired
+2026-04-07 00:16:27,652 - news_app - DEBUG - news.py:34 - Getting news list: category_id=1, page=1, page_size=10
+2026-04-07 00:16:27,658 - news_app - DEBUG - news.py:58 - Getting news detail: news_id=1
+2026-04-07 00:16:27,660 - news_app - INFO - news.py:39 - Retrieved 10 news items for category 1, total: 51
+2026-04-07 00:16:27,673 - news_app - DEBUG - favorite.py:32 - Checking favorite status: not logged in, news_id=1
+2026-04-07 00:16:27,674 - news_app - DEBUG - news.py:21 - Getting categories: skip=0, limit=100
+2026-04-07 00:16:27,677 - news_app - INFO - news.py:23 - Retrieved 8 categories
+2026-04-07 00:16:27,700 - news_app - INFO - news.py:74 - Retrieved news detail: news_id=1, title=国家主席发表2024年新年贺词
+2026-04-07 00:16:27,707 - news_app - DEBUG - history.py:28 - Skipping history: user not logged in or token expired, news_id=1
+2026-04-07 00:16:27,711 - news_app - DEBUG - news.py:34 - Getting news list: category_id=1, page=1, page_size=10
+2026-04-07 00:16:27,719 - news_app - INFO - news.py:39 - Retrieved 10 news items for category 1, total: 51
+2026-04-07 00:16:27,735 - news_app - DEBUG - favorite.py:32 - Checking favorite status: not logged in, news_id=1
+2026-04-07 00:16:27,754 - news_app - DEBUG - history.py:28 - Skipping history: user not logged in or token expired, news_id=1
+2026-04-07 00:16:34,750 - news_app - DEBUG - users.py:70 - Getting current user info: not logged in or token expired
+2026-04-07 00:16:34,772 - news_app - DEBUG - users.py:70 - Getting current user info: not logged in or token expired
+2026-04-07 00:16:34,792 - news_app - DEBUG - favorite.py:91 - Getting favorite list: user_id=2, page=1, page_size=10
+2026-04-07 00:16:34,799 - news_app - DEBUG - users.py:70 - Getting current user info: not logged in or token expired
+2026-04-07 00:16:34,805 - news_app - INFO - favorite.py:112 - Retrieved 0 favorites for user 2, total: 0
+2026-04-07 00:16:34,814 - news_app - DEBUG - users.py:70 - Getting current user info: not logged in or token expired
+2026-04-07 00:16:34,816 - news_app - DEBUG - news.py:58 - Getting news detail: news_id=1
+2026-04-07 00:16:34,828 - news_app - DEBUG - users.py:70 - Getting current user info: not logged in or token expired
+2026-04-07 00:16:34,834 - news_app - INFO - news.py:74 - Retrieved news detail: news_id=1, title=国家主席发表2024年新年贺词
+2026-04-07 00:16:34,842 - news_app - DEBUG - users.py:70 - Getting current user info: not logged in or token expired
+2026-04-07 00:16:34,857 - news_app - DEBUG - news.py:21 - Getting categories: skip=0, limit=100
+2026-04-07 00:16:34,858 - news_app - DEBUG - users.py:70 - Getting current user info: not logged in or token expired
+2026-04-07 00:16:34,860 - news_app - INFO - news.py:23 - Retrieved 8 categories
+2026-04-07 00:16:34,868 - news_app - DEBUG - favorite.py:32 - Checking favorite status: not logged in, news_id=1
+2026-04-07 00:16:34,870 - news_app - DEBUG - news.py:58 - Getting news detail: news_id=1
+2026-04-07 00:16:34,882 - news_app - DEBUG - users.py:70 - Getting current user info: not logged in or token expired
+2026-04-07 00:16:34,888 - news_app - DEBUG - news.py:34 - Getting news list: category_id=1, page=1, page_size=10
+2026-04-07 00:16:34,903 - news_app - INFO - news.py:74 - Retrieved news detail: news_id=1, title=国家主席发表2024年新年贺词
+2026-04-07 00:16:34,905 - news_app - INFO - news.py:39 - Retrieved 10 news items for category 1, total: 51
+2026-04-07 00:16:34,907 - news_app - DEBUG - history.py:28 - Skipping history: user not logged in or token expired, news_id=1
+2026-04-07 00:16:34,909 - news_app - DEBUG - news.py:21 - Getting categories: skip=0, limit=100
+2026-04-07 00:16:34,914 - news_app - INFO - news.py:23 - Retrieved 8 categories
+2026-04-07 00:16:34,935 - news_app - DEBUG - favorite.py:32 - Checking favorite status: not logged in, news_id=1
+2026-04-07 00:16:34,936 - news_app - DEBUG - news.py:34 - Getting news list: category_id=1, page=1, page_size=10
+2026-04-07 00:16:34,939 - news_app - INFO - news.py:39 - Retrieved 10 news items for category 1, total: 51
+2026-04-07 00:16:34,950 - news_app - DEBUG - history.py:28 - Skipping history: user not logged in or token expired, news_id=1
+2026-04-07 00:16:59,802 - news_app - DEBUG - users.py:70 - Getting current user info: not logged in or token expired
+2026-04-07 00:16:59,815 - news_app - DEBUG - users.py:70 - Getting current user info: not logged in or token expired
+2026-04-07 00:16:59,828 - news_app - DEBUG - users.py:70 - Getting current user info: not logged in or token expired
+2026-04-07 00:16:59,845 - news_app - DEBUG - users.py:70 - Getting current user info: not logged in or token expired
+2026-04-07 00:16:59,876 - news_app - DEBUG - users.py:70 - Getting current user info: not logged in or token expired
+2026-04-07 00:16:59,903 - news_app - DEBUG - users.py:70 - Getting current user info: not logged in or token expired
+2026-04-07 00:16:59,912 - news_app - DEBUG - news.py:21 - Getting categories: skip=0, limit=100
+2026-04-07 00:16:59,914 - news_app - INFO - news.py:23 - Retrieved 8 categories
+2026-04-07 00:16:59,924 - news_app - DEBUG - users.py:70 - Getting current user info: not logged in or token expired
+2026-04-07 00:16:59,945 - news_app - DEBUG - users.py:70 - Getting current user info: not logged in or token expired
+2026-04-07 00:16:59,970 - news_app - DEBUG - news.py:34 - Getting news list: category_id=1, page=1, page_size=10
+2026-04-07 00:16:59,982 - news_app - DEBUG - news.py:21 - Getting categories: skip=0, limit=100
+2026-04-07 00:16:59,984 - news_app - INFO - news.py:39 - Retrieved 10 news items for category 1, total: 51
+2026-04-07 00:16:59,986 - news_app - INFO - news.py:23 - Retrieved 8 categories
+2026-04-07 00:16:59,994 - news_app - DEBUG - news.py:58 - Getting news detail: news_id=1
+2026-04-07 00:17:00,030 - news_app - DEBUG - favorite.py:91 - Getting favorite list: user_id=2, page=1, page_size=10
+2026-04-07 00:17:00,033 - news_app - INFO - news.py:74 - Retrieved news detail: news_id=1, title=国家主席发表2024年新年贺词
+2026-04-07 00:17:00,041 - news_app - INFO - favorite.py:112 - Retrieved 0 favorites for user 2, total: 0
+2026-04-07 00:17:00,048 - news_app - DEBUG - news.py:58 - Getting news detail: news_id=1
+2026-04-07 00:17:00,060 - news_app - DEBUG - news.py:34 - Getting news list: category_id=1, page=1, page_size=10
+2026-04-07 00:17:00,065 - news_app - INFO - news.py:74 - Retrieved news detail: news_id=1, title=国家主席发表2024年新年贺词
+2026-04-07 00:17:00,067 - news_app - INFO - news.py:39 - Retrieved 10 news items for category 1, total: 51
+2026-04-07 00:17:00,159 - news_app - DEBUG - favorite.py:32 - Checking favorite status: not logged in, news_id=1
+2026-04-07 00:17:00,182 - news_app - DEBUG - favorite.py:32 - Checking favorite status: not logged in, news_id=1
+2026-04-07 00:17:00,189 - news_app - DEBUG - history.py:28 - Skipping history: user not logged in or token expired, news_id=1
+2026-04-07 00:17:00,210 - news_app - DEBUG - history.py:28 - Skipping history: user not logged in or token expired, news_id=1
+2026-04-07 00:17:22,318 - news_app - DEBUG - users.py:70 - Getting current user info: not logged in or token expired
+2026-04-07 00:17:22,330 - news_app - DEBUG - users.py:70 - Getting current user info: not logged in or token expired
+2026-04-07 00:17:22,347 - news_app - DEBUG - news.py:58 - Getting news detail: news_id=404
+2026-04-07 00:17:22,360 - news_app - INFO - news.py:74 - Retrieved news detail: news_id=404, title=测试
+2026-04-07 00:17:22,379 - news_app - DEBUG - favorite.py:32 - Checking favorite status: not logged in, news_id=404
+2026-04-07 00:17:22,390 - news_app - DEBUG - history.py:28 - Skipping history: user not logged in or token expired, news_id=404
+2026-04-07 00:17:26,093 - news_app - DEBUG - users.py:70 - Getting current user info: not logged in or token expired
+2026-04-07 00:17:26,108 - news_app - DEBUG - users.py:70 - Getting current user info: not logged in or token expired
+2026-04-07 00:17:26,129 - news_app - DEBUG - news.py:58 - Getting news detail: news_id=404
+2026-04-07 00:17:26,146 - news_app - INFO - news.py:74 - Retrieved news detail: news_id=404, title=测试
+2026-04-07 00:17:26,183 - news_app - DEBUG - favorite.py:32 - Checking favorite status: not logged in, news_id=404
+2026-04-07 00:17:26,213 - news_app - DEBUG - history.py:28 - Skipping history: user not logged in or token expired, news_id=404
+2026-04-07 00:17:26,235 - news_app - DEBUG - users.py:70 - Getting current user info: not logged in or token expired
+2026-04-07 00:17:26,257 - news_app - DEBUG - users.py:70 - Getting current user info: not logged in or token expired
+2026-04-07 00:17:26,283 - news_app - DEBUG - favorite.py:91 - Getting favorite list: user_id=2, page=1, page_size=10
+2026-04-07 00:17:26,290 - news_app - DEBUG - users.py:70 - Getting current user info: not logged in or token expired
+2026-04-07 00:17:26,297 - news_app - INFO - favorite.py:112 - Retrieved 0 favorites for user 2, total: 0
+2026-04-07 00:17:26,312 - news_app - DEBUG - users.py:70 - Getting current user info: not logged in or token expired
+2026-04-07 00:17:26,335 - news_app - DEBUG - users.py:70 - Getting current user info: not logged in or token expired
+2026-04-07 00:17:26,338 - news_app - DEBUG - news.py:21 - Getting categories: skip=0, limit=100
+2026-04-07 00:17:26,345 - news_app - INFO - news.py:23 - Retrieved 8 categories
+2026-04-07 00:17:26,356 - news_app - DEBUG - users.py:70 - Getting current user info: not logged in or token expired
+2026-04-07 00:17:26,364 - news_app - DEBUG - news.py:58 - Getting news detail: news_id=1
+2026-04-07 00:17:26,384 - news_app - DEBUG - users.py:70 - Getting current user info: not logged in or token expired
+2026-04-07 00:17:26,394 - news_app - INFO - news.py:74 - Retrieved news detail: news_id=1, title=国家主席发表2024年新年贺词
+2026-04-07 00:17:26,403 - news_app - DEBUG - users.py:70 - Getting current user info: not logged in or token expired
+2026-04-07 00:17:26,424 - news_app - DEBUG - news.py:34 - Getting news list: category_id=1, page=1, page_size=10
+2026-04-07 00:17:26,433 - news_app - INFO - news.py:39 - Retrieved 10 news items for category 1, total: 51
+2026-04-07 00:17:26,445 - news_app - DEBUG - news.py:21 - Getting categories: skip=0, limit=100
+2026-04-07 00:17:26,447 - news_app - INFO - news.py:23 - Retrieved 8 categories
+2026-04-07 00:17:26,459 - news_app - DEBUG - favorite.py:32 - Checking favorite status: not logged in, news_id=1
+2026-04-07 00:17:26,495 - news_app - DEBUG - history.py:28 - Skipping history: user not logged in or token expired, news_id=1
+2026-04-07 00:17:26,500 - news_app - DEBUG - news.py:34 - Getting news list: category_id=1, page=1, page_size=10
+2026-04-07 00:17:26,506 - news_app - INFO - news.py:39 - Retrieved 10 news items for category 1, total: 51
+2026-04-07 00:17:26,513 - news_app - DEBUG - news.py:58 - Getting news detail: news_id=1
+2026-04-07 00:17:26,527 - news_app - INFO - news.py:74 - Retrieved news detail: news_id=1, title=国家主席发表2024年新年贺词
+2026-04-07 00:17:26,549 - news_app - DEBUG - favorite.py:32 - Checking favorite status: not logged in, news_id=1
+2026-04-07 00:17:26,564 - news_app - DEBUG - history.py:28 - Skipping history: user not logged in or token expired, news_id=1
+2026-04-07 00:17:31,728 - news_app - DEBUG - news.py:21 - Getting categories: skip=0, limit=100
+2026-04-07 00:17:31,730 - news_app - INFO - news.py:23 - Retrieved 8 categories
+2026-04-07 00:17:31,743 - news_app - DEBUG - news.py:34 - Getting news list: category_id=1, page=1, page_size=10
+2026-04-07 00:17:31,749 - news_app - INFO - news.py:39 - Retrieved 10 news items for category 1, total: 51
+2026-04-07 00:17:38,048 - news_app - DEBUG - news.py:238 - Searching news: keyword=测试, category_id=1, page=1, page_size=10
+2026-04-07 00:17:38,049 - news_app - DEBUG - news.py:214 - Searching news: keyword=测试, category_id=1, skip=0, limit=10
+2026-04-07 00:17:38,066 - news_app - INFO - news.py:252 - Searched news: found 1 items, total: 1
+2026-04-07 00:17:38,066 - news_app - INFO - news.py:267 - Searched news: found 1 items, total: 1
+2026-04-07 00:17:40,074 - news_app - DEBUG - news.py:58 - Getting news detail: news_id=404
+2026-04-07 00:17:40,086 - news_app - INFO - news.py:74 - Retrieved news detail: news_id=404, title=测试
+2026-04-07 00:17:40,109 - news_app - DEBUG - favorite.py:37 - Checking favorite status: user_id=2, news_id=404
+2026-04-07 00:17:40,112 - news_app - INFO - favorite.py:41 - Checked favorite status: user_id=2, news_id=404, is_favorited=False
+2026-04-07 00:17:40,128 - news_app - DEBUG - history.py:31 - Adding history: user_id=2, news_id=404
+2026-04-07 00:17:40,152 - news_app - INFO - history.py:33 - Added history: user_id=2, news_id=404
+2026-04-07 00:18:52,756 - news_app - DEBUG - users.py:70 - Getting current user info: not logged in or token expired
+2026-04-07 00:18:52,774 - news_app - DEBUG - users.py:70 - Getting current user info: not logged in or token expired
+2026-04-07 00:18:52,801 - news_app - DEBUG - news.py:58 - Getting news detail: news_id=404
+2026-04-07 00:18:52,818 - news_app - DEBUG - news.py:58 - Getting news detail: news_id=404
+2026-04-07 00:18:52,830 - news_app - INFO - news.py:74 - Retrieved news detail: news_id=404, title=测试
+2026-04-07 00:18:52,863 - news_app - INFO - news.py:74 - Retrieved news detail: news_id=404, title=测试
+2026-04-07 00:18:52,865 - news_app - DEBUG - users.py:70 - Getting current user info: not logged in or token expired
+2026-04-07 00:18:52,879 - news_app - DEBUG - favorite.py:32 - Checking favorite status: not logged in, news_id=404
+2026-04-07 00:18:52,911 - news_app - DEBUG - users.py:70 - Getting current user info: not logged in or token expired
+2026-04-07 00:18:52,916 - news_app - DEBUG - favorite.py:37 - Checking favorite status: user_id=2, news_id=404
+2026-04-07 00:18:52,929 - news_app - INFO - favorite.py:41 - Checked favorite status: user_id=2, news_id=404, is_favorited=False
+2026-04-07 00:18:52,935 - news_app - DEBUG - history.py:28 - Skipping history: user not logged in or token expired, news_id=404
+2026-04-07 00:18:52,949 - news_app - DEBUG - users.py:70 - Getting current user info: not logged in or token expired
+2026-04-07 00:18:52,959 - news_app - DEBUG - news.py:21 - Getting categories: skip=0, limit=100
+2026-04-07 00:18:52,962 - news_app - INFO - news.py:23 - Retrieved 8 categories
+2026-04-07 00:18:52,982 - news_app - DEBUG - users.py:70 - Getting current user info: not logged in or token expired
+2026-04-07 00:18:52,983 - news_app - DEBUG - history.py:31 - Adding history: user_id=2, news_id=404
+2026-04-07 00:18:52,995 - news_app - DEBUG - news.py:34 - Getting news list: category_id=1, page=1, page_size=10
+2026-04-07 00:18:53,006 - news_app - INFO - news.py:39 - Retrieved 10 news items for category 1, total: 51
+2026-04-07 00:18:53,010 - news_app - DEBUG - users.py:70 - Getting current user info: not logged in or token expired
+2026-04-07 00:18:53,012 - news_app - INFO - history.py:33 - Added history: user_id=2, news_id=404
+2026-04-07 00:18:53,074 - news_app - DEBUG - users.py:70 - Getting current user info: not logged in or token expired
+2026-04-07 00:18:53,124 - news_app - DEBUG - users.py:70 - Getting current user info: not logged in or token expired
+2026-04-07 00:18:53,138 - news_app - DEBUG - users.py:70 - Getting current user info: not logged in or token expired
+2026-04-07 00:18:53,142 - news_app - DEBUG - news.py:21 - Getting categories: skip=0, limit=100
+2026-04-07 00:18:53,145 - news_app - INFO - news.py:23 - Retrieved 8 categories
+2026-04-07 00:18:53,148 - news_app - DEBUG - news.py:58 - Getting news detail: news_id=1
+2026-04-07 00:18:53,182 - news_app - DEBUG - news.py:34 - Getting news list: category_id=1, page=1, page_size=10
+2026-04-07 00:18:53,184 - news_app - INFO - news.py:74 - Retrieved news detail: news_id=1, title=国家主席发表2024年新年贺词
+2026-04-07 00:18:53,192 - news_app - INFO - news.py:39 - Retrieved 10 news items for category 1, total: 51
+2026-04-07 00:18:53,199 - news_app - DEBUG - news.py:58 - Getting news detail: news_id=1
+2026-04-07 00:18:53,214 - news_app - INFO - news.py:74 - Retrieved news detail: news_id=1, title=国家主席发表2024年新年贺词
+2026-04-07 00:18:53,228 - news_app - DEBUG - favorite.py:32 - Checking favorite status: not logged in, news_id=1
+2026-04-07 00:18:53,239 - news_app - DEBUG - favorite.py:32 - Checking favorite status: not logged in, news_id=1
+2026-04-07 00:18:53,245 - news_app - DEBUG - history.py:28 - Skipping history: user not logged in or token expired, news_id=1
+2026-04-07 00:18:53,252 - news_app - DEBUG - history.py:28 - Skipping history: user not logged in or token expired, news_id=1
+2026-04-07 00:20:55,261 - news_app - DEBUG - news.py:58 - Getting news detail: news_id=404
+2026-04-07 00:20:55,274 - news_app - INFO - news.py:74 - Retrieved news detail: news_id=404, title=测试
+2026-04-07 00:20:55,290 - news_app - DEBUG - favorite.py:37 - Checking favorite status: user_id=2, news_id=404
+2026-04-07 00:20:55,292 - news_app - INFO - favorite.py:41 - Checked favorite status: user_id=2, news_id=404, is_favorited=False
+2026-04-07 00:20:55,309 - news_app - DEBUG - history.py:31 - Adding history: user_id=2, news_id=404
+2026-04-07 00:20:55,320 - news_app - INFO - history.py:33 - Added history: user_id=2, news_id=404
+2026-04-07 00:20:58,075 - news_app - DEBUG - users.py:77 - Getting current user info: user_id=2, username=dk
+2026-04-07 00:20:58,076 - news_app - INFO - users.py:78 - Retrieved current user info: user_id=2, username=dk
+2026-04-07 00:21:09,388 - news_app - DEBUG - news.py:21 - Getting categories: skip=0, limit=100
+2026-04-07 00:21:09,389 - news_app - INFO - news.py:23 - Retrieved 8 categories
+2026-04-07 00:21:09,400 - news_app - DEBUG - news.py:34 - Getting news list: category_id=1, page=1, page_size=10
+2026-04-07 00:21:09,402 - news_app - INFO - news.py:39 - Retrieved 10 news items for category 1, total: 51
+2026-04-07 00:21:14,562 - news_app - DEBUG - history.py:50 - Getting history list: user_id=2, page=1, page_size=10
+2026-04-07 00:21:14,567 - news_app - INFO - history.py:69 - Retrieved 2 history items for user 2, total: 2
+2026-04-07 00:21:15,610 - news_app - DEBUG - favorite.py:91 - Getting favorite list: user_id=2, page=1, page_size=10
+2026-04-07 00:21:15,614 - news_app - INFO - favorite.py:112 - Retrieved 0 favorites for user 2, total: 0
+2026-04-07 00:21:17,617 - news_app - DEBUG - users.py:77 - Getting current user info: user_id=2, username=dk
+2026-04-07 00:21:17,617 - news_app - INFO - users.py:78 - Retrieved current user info: user_id=2, username=dk
+2026-04-07 00:21:21,028 - news_app - DEBUG - news.py:21 - Getting categories: skip=0, limit=100
+2026-04-07 00:21:21,029 - news_app - INFO - news.py:23 - Retrieved 8 categories
+2026-04-07 00:21:21,041 - news_app - DEBUG - news.py:34 - Getting news list: category_id=1, page=1, page_size=10
+2026-04-07 00:21:21,045 - news_app - INFO - news.py:39 - Retrieved 10 news items for category 1, total: 51
+2026-04-07 00:21:25,056 - news_app - DEBUG - news.py:34 - Getting news list: category_id=1, page=2, page_size=10
+2026-04-07 00:21:25,065 - news_app - INFO - news.py:39 - Retrieved 10 news items for category 1, total: 51
+2026-04-07 00:21:25,214 - news_app - DEBUG - news.py:34 - Getting news list: category_id=1, page=3, page_size=10
+2026-04-07 00:21:25,221 - news_app - INFO - news.py:39 - Retrieved 10 news items for category 1, total: 51
+2026-04-07 00:21:25,382 - news_app - DEBUG - news.py:34 - Getting news list: category_id=1, page=4, page_size=10
+2026-04-07 00:21:25,390 - news_app - INFO - news.py:39 - Retrieved 10 news items for category 1, total: 51
+2026-04-07 00:21:25,552 - news_app - DEBUG - news.py:34 - Getting news list: category_id=1, page=5, page_size=10
+2026-04-07 00:21:25,558 - news_app - INFO - news.py:39 - Retrieved 10 news items for category 1, total: 51
+2026-04-07 00:21:25,777 - news_app - DEBUG - news.py:34 - Getting news list: category_id=1, page=6, page_size=10
+2026-04-07 00:21:25,785 - news_app - INFO - news.py:39 - Retrieved 1 news items for category 1, total: 51
+2026-04-07 00:21:26,996 - news_app - DEBUG - news.py:58 - Getting news detail: news_id=404
+2026-04-07 00:21:27,009 - news_app - INFO - news.py:74 - Retrieved news detail: news_id=404, title=测试
+2026-04-07 00:21:27,030 - news_app - DEBUG - favorite.py:37 - Checking favorite status: user_id=2, news_id=404
+2026-04-07 00:21:27,032 - news_app - INFO - favorite.py:41 - Checked favorite status: user_id=2, news_id=404, is_favorited=False
+2026-04-07 00:21:27,046 - news_app - DEBUG - history.py:31 - Adding history: user_id=2, news_id=404
+2026-04-07 00:21:27,053 - news_app - INFO - history.py:33 - Added history: user_id=2, news_id=404
+2026-04-07 00:21:30,829 - news_app - DEBUG - users.py:77 - Getting current user info: user_id=2, username=dk
+2026-04-07 00:21:30,829 - news_app - INFO - users.py:78 - Retrieved current user info: user_id=2, username=dk
+2026-04-07 00:22:28,302 - news_app - INFO - main.py:14 - Starting News App API
+2026-04-07 00:23:06,140 - news_app - INFO - main.py:14 - Starting News App API
+2026-04-07 00:23:06,245 - news_app - INFO - main.py:14 - Starting News App API
+2026-04-07 00:23:28,816 - news_app - DEBUG - users.py:70 - Getting current user info: not logged in or token expired
+2026-04-07 00:23:35,958 - news_app - DEBUG - users.py:70 - Getting current user info: not logged in or token expired
+2026-04-07 00:26:35,249 - news_app - DEBUG - users.py:77 - Getting current user info: user_id=2, username=dk
+2026-04-07 00:26:35,250 - news_app - INFO - users.py:78 - Retrieved current user info: user_id=2, username=dk
+2026-04-07 00:26:37,541 - news_app - DEBUG - news.py:290 - Getting user news list: page=1, page_size=10
+2026-04-07 00:30:22,703 - news_app - DEBUG - users.py:77 - Getting current user info: user_id=2, username=dk
+2026-04-07 00:30:22,704 - news_app - INFO - users.py:78 - Retrieved current user info: user_id=2, username=dk
+2026-04-07 00:30:30,287 - news_app - DEBUG - users.py:77 - Getting current user info: user_id=2, username=dk
+2026-04-07 00:30:30,287 - news_app - INFO - users.py:78 - Retrieved current user info: user_id=2, username=dk
+2026-04-07 00:30:38,130 - news_app - DEBUG - news.py:21 - Getting categories: skip=0, limit=100
+2026-04-07 00:30:38,189 - news_app - INFO - news.py:23 - Retrieved 8 categories
+2026-04-07 00:30:38,208 - news_app - DEBUG - news.py:34 - Getting news list: category_id=1, page=1, page_size=10
+2026-04-07 00:30:38,253 - news_app - INFO - news.py:39 - Retrieved 10 news items for category 1, total: 51
+2026-04-07 00:30:43,665 - news_app - DEBUG - news.py:21 - Getting categories: skip=0, limit=100
+2026-04-07 00:30:43,666 - news_app - INFO - news.py:23 - Retrieved 8 categories
+2026-04-07 00:30:46,111 - news_app - DEBUG - favorite.py:91 - Getting favorite list: user_id=2, page=1, page_size=10
+2026-04-07 00:30:46,138 - news_app - INFO - favorite.py:112 - Retrieved 0 favorites for user 2, total: 0
+2026-04-07 00:30:47,873 - news_app - DEBUG - history.py:50 - Getting history list: user_id=2, page=1, page_size=10
+2026-04-07 00:30:47,885 - news_app - INFO - history.py:69 - Retrieved 2 history items for user 2, total: 2
+2026-04-07 00:30:50,212 - news_app - DEBUG - ai.py:55 - Get chat history for user: 2
+2026-04-07 00:30:50,214 - news_app - DEBUG - ai_service.py:90 - Get chat history: user_id=2
+2026-04-07 00:30:50,215 - news_app - INFO - ai.py:60 - Retrieved chat history for user: 2
+2026-04-07 00:30:51,518 - news_app - DEBUG - users.py:77 - Getting current user info: user_id=2, username=dk
+2026-04-07 00:30:51,518 - news_app - INFO - users.py:78 - Retrieved current user info: user_id=2, username=dk
+2026-04-07 00:30:53,541 - news_app - DEBUG - news.py:21 - Getting categories: skip=0, limit=100
+2026-04-07 00:30:53,543 - news_app - INFO - news.py:23 - Retrieved 8 categories
+2026-04-07 00:30:53,553 - news_app - DEBUG - news.py:34 - Getting news list: category_id=1, page=1, page_size=10
+2026-04-07 00:30:53,565 - news_app - INFO - news.py:39 - Retrieved 10 news items for category 1, total: 51
+2026-04-07 00:31:00,766 - news_app - DEBUG - news.py:34 - Getting news list: category_id=1, page=5, page_size=10
+2026-04-07 00:31:00,770 - news_app - INFO - news.py:39 - Retrieved 10 news items for category 1, total: 51
+2026-04-07 00:31:02,569 - news_app - DEBUG - news.py:34 - Getting news list: category_id=1, page=6, page_size=10
+2026-04-07 00:31:02,572 - news_app - INFO - news.py:39 - Retrieved 1 news items for category 1, total: 51
+2026-04-07 00:31:50,510 - news_app - DEBUG - news.py:21 - Getting categories: skip=0, limit=100
+2026-04-07 00:31:50,511 - news_app - INFO - news.py:23 - Retrieved 8 categories
+2026-04-07 00:31:50,522 - news_app - DEBUG - news.py:34 - Getting news list: category_id=1, page=1, page_size=10
+2026-04-07 00:31:50,525 - news_app - INFO - news.py:39 - Retrieved 10 news items for category 1, total: 51
+2026-04-07 00:33:17,047 - news_app - DEBUG - news.py:34 - Getting news list: category_id=1, page=2, page_size=10
+2026-04-07 00:33:17,053 - news_app - INFO - news.py:39 - Retrieved 10 news items for category 1, total: 51
+2026-04-07 00:33:17,189 - news_app - DEBUG - news.py:34 - Getting news list: category_id=1, page=3, page_size=10
+2026-04-07 00:33:17,193 - news_app - INFO - news.py:39 - Retrieved 10 news items for category 1, total: 51
+2026-04-07 00:33:17,329 - news_app - DEBUG - news.py:34 - Getting news list: category_id=1, page=4, page_size=10
+2026-04-07 00:33:17,334 - news_app - INFO - news.py:39 - Retrieved 10 news items for category 1, total: 51
+2026-04-07 00:33:17,483 - news_app - DEBUG - news.py:34 - Getting news list: category_id=1, page=5, page_size=10
+2026-04-07 00:33:17,486 - news_app - INFO - news.py:39 - Retrieved 10 news items for category 1, total: 51
+2026-04-07 00:33:17,652 - news_app - DEBUG - news.py:34 - Getting news list: category_id=1, page=6, page_size=10
+2026-04-07 00:33:17,655 - news_app - INFO - news.py:39 - Retrieved 1 news items for category 1, total: 51
+2026-04-07 00:33:26,150 - news_app - DEBUG - news.py:34 - Getting news list: category_id=8, page=1, page_size=10
+2026-04-07 00:33:26,159 - news_app - INFO - news.py:39 - Retrieved 10 news items for category 8, total: 54
+2026-04-07 00:33:27,094 - news_app - DEBUG - news.py:34 - Getting news list: category_id=7, page=1, page_size=10
+2026-04-07 00:33:27,104 - news_app - INFO - news.py:39 - Retrieved 10 news items for category 7, total: 50
+2026-04-07 00:33:27,986 - news_app - DEBUG - news.py:34 - Getting news list: category_id=5, page=1, page_size=10
+2026-04-07 00:33:28,071 - news_app - INFO - news.py:39 - Retrieved 10 news items for category 5, total: 46
+2026-04-07 00:33:28,801 - news_app - DEBUG - news.py:34 - Getting news list: category_id=4, page=1, page_size=10
+2026-04-07 00:33:28,806 - news_app - INFO - news.py:39 - Retrieved 10 news items for category 4, total: 57
+2026-04-07 00:33:29,636 - news_app - DEBUG - news.py:34 - Getting news list: category_id=3, page=1, page_size=10
+2026-04-07 00:33:29,643 - news_app - INFO - news.py:39 - Retrieved 10 news items for category 3, total: 51
+2026-04-07 00:33:30,316 - news_app - DEBUG - news.py:34 - Getting news list: category_id=2, page=1, page_size=10
+2026-04-07 00:33:30,322 - news_app - INFO - news.py:39 - Retrieved 10 news items for category 2, total: 51
+2026-04-07 00:33:31,017 - news_app - DEBUG - news.py:34 - Getting news list: category_id=1, page=1, page_size=10
+2026-04-07 00:33:31,020 - news_app - INFO - news.py:39 - Retrieved 10 news items for category 1, total: 51
